@@ -21,7 +21,7 @@ export const courses = [
 "description": "Understand user research, wireframing, prototyping, and UI design principles using Figma.",
 "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4wvPy0RYn0GIUbiFlky95rGq-mIS-8vZYLkPyK9FW8A&s=10",
 "price": 29.99,
-"soldOut" : false
+"soldOut" : true
 },
 {
 "id": "course-004",
