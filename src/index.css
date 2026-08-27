@@ -51,3 +51,6 @@ header h3{
 .price {
   font-size: 17px;
 }
+.soldOut{
+  filter: grayscale(100%);
+}
