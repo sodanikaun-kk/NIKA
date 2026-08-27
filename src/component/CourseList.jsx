@@ -6,7 +6,7 @@ function CourseList() {
     <div className="courses">
        {/* course card */}
        {
-        courses.map((course) =>(
+        courses.map((course) => (
           <CourseCard
           key={course.id}
           title={course.title}

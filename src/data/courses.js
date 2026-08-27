@@ -3,28 +3,28 @@ export const courses = [
 "id": "course-001",
 "title": "Introduction to Python Programming",
 "description": "Master the basics of Python, from variables and loops to functions and object-oriented concepts.",
-"image_url": "https://example.com",
+"image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUa6UULso4lzyQYZT0aUbiRNjS0PVxLTRXW5lG5nFRSQ&s=10",
 "price": 49.99
 },
 {
 "id": "course-002",
 "title": "Complete Web Development Bootcamp",
 "description": "Learn HTML, CSS, JavaScript, Node.js, and React to build full-stack web applications from scratch.",
-"image_url": "https://example.com",
+"image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdD4bzcXAUygJ9DX-BnqkhAabHQ21SWRWwYoQzmcDAoQ&s=10",
 "price": 149.99
 },
 {
 "id": "course-003",
 "title": "UI/UX Design Essentials",
 "description": "Understand user research, wireframing, prototyping, and UI design principles using Figma.",
-"image_url": "https://example.com",
+"image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4wvPy0RYn0GIUbiFlky95rGq-mIS-8vZYLkPyK9FW8A&s=10",
 "price": 29.99
 },
 {
 "id": "course-004",
 "title": "Data Science and Machine Learning",
 "description": "Dive deep into data analysis, visualization, and building predictive models with Scikit-Learn.",
-"image_url": "https://example.com",
+"image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHZWc3SaZzAlcc3ryFWwTvl1kRsDn10zGevREp6PfvqA&s=10",
 "price": 99.99
 },
 {
